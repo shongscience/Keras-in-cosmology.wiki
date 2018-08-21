@@ -8,8 +8,8 @@ new environment name ***tf***
 
 activate and deactivate the environment as 
 ```
-source activate tf
-source deactivate tf
+$ source activate tf
+$ source deactivate
 ```
 Install INFO: 
 [Example 1](https://dzubo.github.io/python/keras/2017/02/28/how-to-install-keras-with-tensorflow-us.html)
