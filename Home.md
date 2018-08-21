@@ -1,6 +1,6 @@
 Welcome to the Keras-in-cosmology wiki!
 
-1. Install Keras 
+## 1. Install Keras 
 
 `$ conda create -n tf python=2.7 keras tensorflow pandas matplotlib jupyter nb_conda`
 
@@ -14,3 +14,7 @@ $ source deactivate
 Install INFO: 
 [Example 1](https://dzubo.github.io/python/keras/2017/02/28/how-to-install-keras-with-tensorflow-us.html)
 [Example 2](https://www.dataweekends.com/blog/2017/03/09/set-up-your-mac-for-deep-learning-with-python-keras-and-tensorflow)
+
+## 2. Hello! Handwriting
+
+tba
