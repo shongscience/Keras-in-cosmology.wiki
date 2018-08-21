@@ -12,7 +12,5 @@ source activate tf
 source deactivate tf
 ```
 Install INFO: 
-
 [Example 1](https://dzubo.github.io/python/keras/2017/02/28/how-to-install-keras-with-tensorflow-us.html)
-
 [Example 2](https://www.dataweekends.com/blog/2017/03/09/set-up-your-mac-for-deep-learning-with-python-keras-and-tensorflow)
