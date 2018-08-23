@@ -18,3 +18,10 @@ Install INFO:
 ## 2. Hello! Handwriting
 
 tba
+
+
+
+
+## 3. Keras on Spark Cluster 
+
+One of such options is [elephas](https://github.com/maxpumperla/elephas)
