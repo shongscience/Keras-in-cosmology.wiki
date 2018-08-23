@@ -24,4 +24,4 @@ tba
 
 ## 3. Keras on Spark Cluster 
 
-One of such options is [elephas](https://github.com/maxpumperla/elephas)
+Here are some options: [elephas](https://github.com/maxpumperla/elephas) and [databricks documents](https://docs.databricks.com/applications/deep-learning/distributed-deep-learning/dist-keras.html)
