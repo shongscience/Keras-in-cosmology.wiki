@@ -20,8 +20,13 @@ Install INFO:
 tba
 
 
+## 3. 3D-Shape Classifier based on voxels (3d pixels)
+
+tba
 
 
-## 3. Keras on Spark Cluster 
+
+
+## 4. Keras on Spark Cluster 
 
 Here are some options: [elephas](https://github.com/maxpumperla/elephas) and [databricks documents](https://docs.databricks.com/applications/deep-learning/distributed-deep-learning/dist-keras.html)
