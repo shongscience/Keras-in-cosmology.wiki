@@ -17,8 +17,15 @@ Install INFO:
 
 ## 2. Hello! Handwriting
 
-tba
+### 2.1 Multi-layer Perceptrons 
 
+Following [this link](https://machinelearningmastery.com/handwritten-digit-recognition-using-convolutional-neural-networks-python-keras/)
+
+My version of ipynb is here 
+
+### 2.2 Visualizing the Neural Network 
+
+[VizLink](https://keras.io/visualization/)
 
 ## 3. 3D-Shape Classifier based on voxels (3d pixels)
 
