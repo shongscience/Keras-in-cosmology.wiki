@@ -27,6 +27,8 @@ My version of ipynb is here
 
 [VizLink](https://keras.io/visualization/)
 
+Install `pydot`
+
 ## 3. 3D-Shape Classifier based on voxels (3d pixels)
 
 tba
