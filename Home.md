@@ -33,7 +33,7 @@ My version of ipynb is here
 
 Install `pydot`
 
-## 3. 3D-Shape Classifier based on voxels (3d pixels)
+## 3. 3D-Shape Classifier : Voxels vs. Direct Position Vectors
 
 tba
 
