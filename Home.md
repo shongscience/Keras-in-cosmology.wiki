@@ -24,6 +24,7 @@ Install INFO:
 To install nvidia `driver, cuda, cudnn` on Ubuntu, follow [my wiki](https://github.com/shongscience/misc/wiki/Install-cuda-and-tensorflow-gpu-on-Ubuntu)
 
 Then, 
+
 ```$ conda create -n tfgpu python=2.7 keras tensorflow-gpu pandas matplotlib jupyter nb_conda```
 
 ### 1.2. Connecting Jupyter Notebook to a remove Linux Node 
