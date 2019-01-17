@@ -19,7 +19,7 @@ Install INFO:
 [Example 1](https://dzubo.github.io/python/keras/2017/02/28/how-to-install-keras-with-tensorflow-us.html)
 [Example 2](https://www.dataweekends.com/blog/2017/03/09/set-up-your-mac-for-deep-learning-with-python-keras-and-tensorflow)
 
-### Optional: Install Keras with tensor flow-gpu 
+#### Optional: Install Keras with tensor flow-gpu 
 
 `$ conda create -n tfgpu python=2.7 keras tensorflow-gpu pandas matplotlib jupyter nb_conda`
 
