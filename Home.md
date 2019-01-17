@@ -29,7 +29,8 @@ Install INFO:
 
 Launch a Jupyter Notebook without browser: 
 
-> ```
+> 
+```
 shong@slave4:~$ source activate tfgpu
 shong@slave4:~$ jupyter notebook --no-browser --port=9999
 ```
