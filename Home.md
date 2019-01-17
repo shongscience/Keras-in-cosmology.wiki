@@ -23,7 +23,7 @@ Install INFO:
 
 `$ conda create -n tfgpu python=2.7 keras tensorflow-gpu pandas matplotlib jupyter nb_conda`
 
-### 1.2. Connecting a Jupyter Notebook to a remove Linux Node 
+### 1.2. Connecting Jupyter Notebook to a remove Linux Node 
 
 #### On the remote Linux Node 
 
