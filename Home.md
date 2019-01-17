@@ -19,9 +19,25 @@ Install INFO:
 [Example 1](https://dzubo.github.io/python/keras/2017/02/28/how-to-install-keras-with-tensorflow-us.html)
 [Example 2](https://www.dataweekends.com/blog/2017/03/09/set-up-your-mac-for-deep-learning-with-python-keras-and-tensorflow)
 
-#### Optional: Install Keras with tensor flow-gpu 
+### Optional: Install Keras with tensor flow-gpu 
 
 `$ conda create -n tfgpu python=2.7 keras tensorflow-gpu pandas matplotlib jupyter nb_conda`
+
+### Connecting a Jupyter Notebook to a remove Linux Node 
+
+#### On the remote Linux Node 
+
+Launch a Jupyter Notebook without browser: 
+
+> ```shong@slave4:~$ jupyter notebook --no-browser --port=9999```
+
+#### On the local 
+
+```SSH``` to the remote Linux Node as, 
+
+>```ssh -N -L localhost:9998:localhost:9999 shong@slave4``` 
+
+Then, launch a browser and connect to the remote Jupyter Notebook through ```localhost:9998``` port
 
 
 ## 2. Hello! Handwriting
