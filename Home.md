@@ -2,7 +2,7 @@ Welcome to the Keras-in-cosmology wiki!
 
 ## 1. Install Keras 
 
-`$ conda create -n tf python=2.7 keras tensorflow pandas matplotlib jupyter nb_conda`
+`$ conda create -n tf python=2.7 keras tensorflow pandas matplotlib jupyter nb_conda scikit-learn`
 
 new environment name ***tf*** 
 
